@@ -1,0 +1,9 @@
+Day 20 - GitHub Workflow
+
+Today I learned:
+- Git Initialization
+- Git Status
+- Git Remote
+- Git Push
+- Git Pull
+- Git Clone
